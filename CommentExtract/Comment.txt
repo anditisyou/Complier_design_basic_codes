@@ -1,0 +1,108 @@
+hello my name is vaishnavi.
+/* I am here to meet you dear 
+but 
+I
+don't 
+want to
+meet no
+*/
+
+// **Slide 1 – Title**
+
+* Design and Implementation of a Domain-Specific Language for Chatbot Generation
+* Compiler Design PBL
+* Team of 3
+* Department / Semester
+
+---
+
+// **Slide 2 – Problem Statement**
+
+* Chatbot development requires manual coding and configuration
+* No structured language exists to formally define chatbot behavior
+* Need for an automated, rule-based chatbot generation approach
+
+---
+
+// **Slide 3 – Project Objective**
+
+* Design a Domain-Specific Language (DSL) for chatbot definition
+* Implement a compiler for this language
+* Apply all major phases of compiler design
+* Generate deployable chatbot configuration as output
+
+---
+
+// **Slide 4 – Why This is a Compiler Design Project**
+
+* Uses formal language specification
+* Implements lexical and syntax analysis
+* Performs semantic validation
+* Translates source language to target code
+* Follows complete compiler pipeline
+
+---
+
+// **Slide 5 – System Workflow**
+
+* User writes chatbot definition in DSL
+* Lexer converts input into tokens
+* Parser validates syntax using grammar
+* Semantic analyzer checks logical correctness
+* Code generator produces chatbot configuration
+
+---
+
+// **Slide 6 – Chatbot Description Language (DSL)**
+
+* Simple, readable syntax
+* Keyword-based structure
+* Defines chatbot behavior, tone, and rules
+* Example keywords: BOT, TONE, ALLOW, DENY, END
+
+---
+
+// **Slide 7 – Compiler Phases Used**
+
+* Lexical Analysis – Token generation
+* Syntax Analysis – Grammar validation
+* Semantic Analysis – Rule checking
+* Code Generation – JSON / configuration output
+* Error handling for invalid inputs
+
+---
+
+// **Slide 8 – Team Work Division**
+
+* Member 1: Lexer and Parser implementation
+* Member 2: Semantic analysis and code generation
+* Member 3: DSL design, testing, and demonstration
+* Each member handles distinct compiler phases
+
+---
+
+// **Slide 9 – Tools & Technologies**
+
+* LEX / Flex for lexical analysis
+* YACC / Bison for syntax analysis
+* C / C++ for compiler implementation
+* Optional AI for English-to-DSL translation
+
+---
+
+// **Slide 10 – Conclusion & Applications**
+
+* Demonstrates real-world use of compiler design
+* Simplifies chatbot configuration through DSL
+* Valid academic compiler project
+* Applicable to websites, education, and support systems
+
+---
+
+If you want, I can:
+
+* Reduce text further for **strict PPT style**
+* Add **one diagram slide**
+* Prepare **viva questions from these slides**
+
+Just tell me what you need next.
